@@ -1,0 +1,30 @@
+{
+    "name": "Marindra2001/ainftcloud",
+    "description": "AINFTCloud - A powerful PHP application",
+    "type": "project",
+    "require": {
+        "php": ">=8.0"
+    },
+    "require-dev": {
+        "phpunit/phpunit": "^10.0"
+    },
+    "autoload": {
+        "psr-4": {
+            "Ainftcloud\\": "src/"
+        }
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "Ainftcloud\\Tests\\": "tests/"
+        }
+    },
+    "scripts": {
+        "test": "phpunit"
+    },
+    "license": "MIT",
+    "authors": [
+        {
+            "name": "Marindra2001"
+        }
+    ]
+}
